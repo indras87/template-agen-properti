@@ -1,0 +1,6 @@
+// hitung komisi dan daftar centang
+const k = document.querySelector('[data-komisi]')
+if (k) { const q = s => k.querySelector(s), h = q('[name=harga]'), p = q('[name=persen]'), o = n => q(`[data-o=${n}]`), rp = v => v >= 1000 ? `Rp${(v / 1000).toLocaleString('id-ID', { maximumFractionDigits: 2 })} miliar` : `Rp${v.toLocaleString('id-ID', { maximumFractionDigits: 1 })} juta`
+  const hit = () => { o('harga').textContent = rp(+h.value); o('persen').textContent = (+p.value).toLocaleString('id-ID') + '%'; o('hasil').textContent = rp(h.value * p.value / 100) }
+  k.addEventListener('input', e => { if (e.target.name === 'kj') { const s = e.target.value === 'sewa'; Object.assign(p, s ? { min: 5, max: 8, value: 5 } : { min: 2, max: 5, value: 3 }); if (s) Object.assign(h, { min: 10, max: 500, step: 5, value: 60 }); else Object.assign(h, { min: 500, max: 10000, step: 50, value: 2350 }) } hit() }); hit() }
+document.querySelectorAll('[data-centang]').forEach(u => { const n = 'ruas-' + u.dataset.centang; let s = []; try { s = JSON.parse(localStorage.getItem(n)) || [] } catch {} u.querySelectorAll('input').forEach(i => i.checked = s.includes(i.value)); u.addEventListener('change', () => { try { localStorage.setItem(n, JSON.stringify([...u.querySelectorAll('input:checked')].map(i => i.value))) } catch {} }) })

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hitung biaya beli rumah dan cicilan KPR | Ruas</title>
+<meta name="description" content="Hitung BPHTB, honor PPAT, balik nama, pajak penjual, komisi, dan cicilan KPR untuk rumah seken di Bandung.">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#DCE5EB">
+<meta property="og:title" content="Hitung biaya beli rumah dan cicilan KPR | Ruas">
+<meta property="og:description" content="Hitung BPHTB, honor PPAT, balik nama, pajak penjual, komisi, dan cicilan KPR untuk rumah seken di Bandung.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://indras87.github.io/template-agen-properti/foto/dago-udara.webp">
+<link rel="icon" href="foto/ikon.svg?v=12263AD9A23B386588" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&display=swap">
+<link rel="stylesheet" href="css/warna.css">
+<link rel="stylesheet" href="css/ruas.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.min.js","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.15.1/index.js","gsap/ScrollTrigger":"https://cdn.jsdelivr.net/npm/gsap@3.15.1/ScrollTrigger.js","lenis":"https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.mjs"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://indras87.github.io/template-agen-properti/index.html"},{"@type":"ListItem","position":2,"name":"Hitung biaya","item":"https://indras87.github.io/template-agen-properti/simulasi.html"}]}</script>
+</head>
+<body class="h-hitung" data-akar="" style="--w:#DCE5EB">
+<a class="lompat" href="#isi">Langsung ke isi</a>
+<header class="kepala">
+  <a class="logo" href="index.html" aria-label="Ruas Properti, beranda">Ruas</a>
+  <nav class="menu" id="menu" aria-label="Utama">
+    <a href="properti.html">Properti</a>
+    <a href="kawasan.html">Kawasan</a>
+    <a href="agen.html">Agen</a>
+    <a href="simulasi.html" aria-current="page">Hitung biaya</a>
+    <a href="panduan.html">Panduan</a>
+  </nav>
+  <a class="tombol tombol-kepala" href="jual.html">Titip jual</a>
+  <button class="buka-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<main id="isi">
+<nav class="jejak" aria-label="Jejak halaman"><ol><li><a href="index.html">Beranda</a></li><li><span aria-current="page">Hitung biaya</span></li></ol></nav>
+<section class="blok uang pertama"><div class="kepala-blok"><h1>Hitung sampai rupiah terakhir</h1><p>Biaya transaksi dulu, lalu cicilannya.</p></div><div class="biaya" data-biaya data-harga="2350">
+  <div class="biaya-atur">
+    <label class="gelincir">Harga rumah <output data-o="harga"></output><input type="range" name="harga" min="500" max="10000" step="50" value="2350"></label>
+    <label class="gelincir">Komisi agen <output data-o="komisi"></output><input type="range" name="komisi" min="2" max="5" step="0.5" value="3"></label>
+    <label class="saklar"><input type="checkbox" name="pertama" checked><span>Ini properti pertama saya di Kota Bandung</span></label>
+  </div>
+  <div class="jalan-uang" data-jalan></div>
+  <p class="kecil">Perkiraan, bukan penetapan pajak. Nilai tanah diandaikan 60% dari harga. Komisi mengikuti perjanjian tertulis, di sini dianggap ditanggung penjual. Lebar jalur keluar diperbesar 4 kali supaya terlihat. Pastikan ke PPAT dan Bapenda. <a href="panduan/biaya-beli-rumah-seken.html">Dari mana angkanya</a></p>
+</div></section>
+<section class="blok kpr" data-kpr><div class="kepala-blok"><h2>Cicilan per bulan</h2><p>Kolom menunjukkan ke mana cicilan tiap tahun pergi.</p></div>
+<div class="kpr-isi"><div class="kpr-atur">
+<label class="gelincir">Harga rumah <output data-o="harga"></output><input type="range" name="harga" min="500" max="10000" step="50" value="2350"></label>
+<label class="gelincir">Uang muka <output data-o="dp"></output><input type="range" name="dp" min="10" max="60" step="5" value="20"></label>
+<label class="gelincir">Lama cicilan <output data-o="tenor"></output><input type="range" name="tenor" min="5" max="30" step="1" value="20"></label>
+<label class="gelincir">Bunga per tahun <output data-o="bunga"></output><input type="range" name="bunga" min="4" max="13" step="0.25" value="8"></label></div>
+<div class="kpr-hasil"><p class="kpr-angka"><output data-o="cicil"></output></p><p data-o="ket"></p><div class="kolom" data-kolom role="img"></div><p class="kunci-warna"><span class="pk">Pokok</span><span class="bg">Bunga</span></p><p class="kecil" data-o="tahun">Sorot atau ketuk satu kolom untuk melihat rinciannya.</p></div></div>
+<p class="kecil">Memakai bunga tetap sepanjang tenor. Bank umumnya memakai bunga tetap beberapa tahun lalu mengambang, jadi minta tabel angsuran resminya.</p></section>
+</main>
+<footer class="kaki">
+  <div class="barisan" aria-hidden="true"><img class="sketsa" src="foto/sketsa-rs-108.webp" width="1864" height="738" alt="" aria-hidden="true" style="--t:0.64" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-104.webp" width="2000" height="1891" alt="" aria-hidden="true" style="--t:0.92" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-107.webp" width="1809" height="2609" alt="" aria-hidden="true" style="--t:1.28" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-101.webp" width="1775" height="821" alt="" aria-hidden="true" style="--t:0.72" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-102.webp" width="1774" height="2271" alt="" aria-hidden="true" style="--t:1.02" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-112.webp" width="1219" height="964" alt="" aria-hidden="true" style="--t:0.86" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-105.webp" width="1079" height="889" alt="" aria-hidden="true" style="--t:0.9" loading="lazy" decoding="async"></div>
+  <div class="rambu-besar">
+    <p class="rambu-judul">Dari kantor kami di Braga</p>
+    <ul>
+      <li><a href="kawasan/braga.html" style="--w:#2B5575"><span class="ke" style="--d:180deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Braga</span><span class="km">di sini</span></a></li>
+      <li><a href="kawasan/buahbatu.html" style="--w:#224663"><span class="ke" style="--d:142deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Buah Batu</span><span class="km">7,3 km</span></a></li>
+      <li><a href="kawasan/dago.html" style="--w:#386588"><span class="ke" style="--d:7deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Dago</span><span class="km">4,3 km</span></a></li>
+      <li><a href="kawasan/setiabudi.html" style="--w:#487596"><span class="ke" style="--d:-18deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Setiabudi</span><span class="km">6,5 km</span></a></li>
+      <li><a href="kawasan/parahyangan.html" style="--w:#1A3854"><span class="ke" style="--d:-67deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Kota Baru Parahyangan</span><span class="km">20,9 km</span></a></li>
+    </ul>
+  </div>
+  <div class="kaki-isi">
+    <div><p class="logo">Ruas</p><p>PT Ruas Properti Nusantara (contoh)<br>Jalan Braga (alamat contoh), Bandung<br>Buka setiap hari, 9.00 sampai 18.00</p></div>
+    <nav aria-label="Halaman lain"><a href="jual.html">Titip jual atau sewa</a><a href="tentang.html">Tentang kantor</a><a href="kontak.html">Kontak</a><a href="privasi.html">Privasi</a></nav>
+    <div><p><a href="https://wa.me/6280000000000?text=Halo%20Ruas%2C%20saya%20ingin%20bertanya%20tentang%20properti.">WhatsApp 0800 0000 0000</a><br><a href="mailto:halo@contoh.id">halo@contoh.id</a></p><p class="izin">NIB 0000000000000 (contoh)<br>Sertifikat Standar P4 00000000 (contoh)</p></div>
+  </div>
+  <p class="kredit">Contoh template. Listing, agen, harga, dan nomor izin tidak nyata. Peta © kontributor <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, ketinggian dari Terrain Tiles. Foto dari <a href="https://www.pexels.com/license/">Pexels</a>.</p>
+</footer>
+<script type="module" src="js/umum.js"></script>
+<script type="module" src="js/biaya.js"></script>
+<script type="module" src="js/kpr.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruas Properti: rumah dan ruko di lima kawasan Bandung</title>
+<meta name="description" content="Kantor agen properti di Bandung. Telusuri Braga, Buah Batu, Dago, Setiabudi, dan Kota Baru Parahyangan lewat peta, lalu temui agen yang hafal jalannya.">
+<meta name="robots" content="noindex" data-contoh>
+<meta name="theme-color" content="#DCE5EB">
+<meta property="og:title" content="Ruas Properti: rumah dan ruko di lima kawasan Bandung">
+<meta property="og:description" content="Kantor agen properti di Bandung. Telusuri Braga, Buah Batu, Dago, Setiabudi, dan Kota Baru Parahyangan lewat peta, lalu temui agen yang hafal jalannya.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://indras87.github.io/template-agen-properti/foto/dago-udara.webp">
+<link rel="icon" href="foto/ikon.svg?v=12263AD9A23B386588" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&display=swap">
+<link rel="stylesheet" href="css/warna.css">
+<link rel="stylesheet" href="css/ruas.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.min.js","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.15.1/index.js","gsap/ScrollTrigger":"https://cdn.jsdelivr.net/npm/gsap@3.15.1/ScrollTrigger.js","lenis":"https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.mjs"}}</script>
+</head>
+<body class="beranda" data-akar="" style="--w:#DCE5EB">
+<a class="lompat" href="#isi">Langsung ke isi</a>
+<header class="kepala">
+  <a class="logo" href="index.html" aria-label="Ruas Properti, beranda">Ruas</a>
+  <nav class="menu" id="menu" aria-label="Utama">
+    <a href="properti.html">Properti</a>
+    <a href="kawasan.html">Kawasan</a>
+    <a href="agen.html">Agen</a>
+    <a href="simulasi.html">Hitung biaya</a>
+    <a href="panduan.html">Panduan</a>
+  </nav>
+  <a class="tombol tombol-kepala" href="jual.html">Titip jual</a>
+  <button class="buka-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<main id="isi">
+
+<section class="cerita" id="cerita" aria-label="Cari properti lewat peta Bandung">
+  <div class="panggung">
+    <div class="peta" id="peta"></div>
+    <div class="pembuka">
+      <h1><span>Pilih jalannya dulu,</span> <span>baru rumahnya.</span></h1>
+      <form class="cari" action="properti.html" data-cari>
+  <label><span>Saya mau</span><select name="tr"><option value="jual">membeli</option><option value="sewa">menyewa</option></select></label>
+  <label><span>di</span><select name="kw"><option value="">semua kawasan</option><option value="braga">Braga</option><option value="buahbatu">Buah Batu</option><option value="dago">Dago</option><option value="setiabudi">Setiabudi</option><option value="parahyangan">Kota Baru Parahyangan</option></select></label>
+  <label><span>sampai</span><select name="maks"><option value="">berapa pun</option><option value="2000">Rp2 miliar</option><option value="4000">Rp4 miliar</option><option value="7000">Rp7 miliar</option><option value="10000">Rp10 miliar</option></select></label>
+  <button class="tombol">Lihat <b data-jumlah>9</b> properti</button>
+</form>
+    </div>
+    <div class="berdiri" aria-label="Properti di peta">
+      <a class="rumah" data-kw="braga" data-x="5217" data-y="-1671" href="properti/rumah-kantor-naripan.html" style="--w:#2B5575"><i class="alas" style="aspect-ratio:1809/2609;-webkit-mask-image:url(foto/potong-rs-107.webp);mask-image:url(foto/potong-rs-107.webp)"></i><img src="foto/potong-rs-107.webp" width="1809" height="2609" alt=""  decoding="async"><img class="sketsa" src="foto/sketsa-rs-107.webp" width="1809" height="2609" alt="" aria-hidden="true"  decoding="async"><span class="plang"><b>Rp8,5 miliar</b><span>Rumah kantor tiga lantai di Tamblong</span></span></a>
+      <a class="rumah" data-kw="buahbatu" data-x="7817" data-y="-4568" href="properti/rumah-muka-lebar-batu-kencana.html" style="--w:#224663"><i class="alas" style="aspect-ratio:1864/738;-webkit-mask-image:url(foto/potong-rs-108.webp);mask-image:url(foto/potong-rs-108.webp)"></i><img src="foto/potong-rs-108.webp" width="1864" height="738" alt=""  decoding="async"><img class="sketsa" src="foto/sketsa-rs-108.webp" width="1864" height="738" alt="" aria-hidden="true"  decoding="async"><span class="plang"><b>Rp2,35 miliar</b><span>Rumah muka lebar di Batu Kencana</span></span></a>
+      <a class="rumah" data-kw="dago" data-x="5756" data-y="2205" href="properti/rumah-batu-tubagus-ismail.html" style="--w:#386588"><i class="alas" style="aspect-ratio:1775/821;-webkit-mask-image:url(foto/potong-rs-101.webp);mask-image:url(foto/potong-rs-101.webp)"></i><img src="foto/potong-rs-101.webp" width="1775" height="821" alt=""  decoding="async"><img class="sketsa" src="foto/sketsa-rs-101.webp" width="1775" height="821" alt="" aria-hidden="true"  decoding="async"><span class="plang"><b>Rp6,9 miliar</b><span>Rumah batu di Tubagus Ismail</span></span></a>
+      <a class="rumah" data-kw="setiabudi" data-x="3376" data-y="3753" href="properti/rumah-balkon-budi-sari.html" style="--w:#487596"><i class="alas" style="aspect-ratio:2000/1891;-webkit-mask-image:url(foto/potong-rs-104.webp);mask-image:url(foto/potong-rs-104.webp)"></i><img src="foto/potong-rs-104.webp" width="2000" height="1891" alt=""  decoding="async"><img class="sketsa" src="foto/sketsa-rs-104.webp" width="2000" height="1891" alt="" aria-hidden="true"  decoding="async"><span class="plang"><b>Rp3,9 miliar</b><span>Rumah balkon kayu di Budi Sari</span></span></a>
+      <a class="rumah" data-kw="parahyangan" data-x="-9398" data-y="4969" href="properti/rumah-atap-miring-wangsakerta.html" style="--w:#1A3854"><i class="alas" style="aspect-ratio:1219/964;-webkit-mask-image:url(foto/potong-rs-112.webp);mask-image:url(foto/potong-rs-112.webp)"></i><img src="foto/potong-rs-112.webp" width="1219" height="964" alt=""  decoding="async"><img class="sketsa" src="foto/sketsa-rs-112.webp" width="1219" height="964" alt="" aria-hidden="true"  decoding="async"><span class="plang"><b>Rp3,2 miliar</b><span>Rumah atap miring di Wangsakerta</span></span></a>
+    </div>
+    <article class="henti" data-kw="braga" id="henti-braga" style="--w:#2B5575;--g:#17354C">
+      <div class="henti-teks">
+        <h2>Braga</h2>
+        <p>Pusat kota lama. Turun dari rumah, langsung sampai.</p>
+        <dl><div><dt>Ketinggian</dt><dd>709 mdpl</dd></div><div><dt>Kantor kami</dt><dd>ada di sini</dd></div></dl>
+        <a class="tombol" href="kawasan/braga.html">Lihat 2 properti</a>
+      </div>
+      <figure class="henti-foto"><img src="foto/braga-jalan-k.webp" srcset="foto/braga-jalan-k.webp 820w, foto/braga-jalan.webp 1800w" sizes="(min-width:900px) 24vw, 40vw" width="1800" height="1200" alt="Peserta berkostum tradisional di Jalan Braga yang rindang" loading="lazy" decoding="async"></figure>
+    </article>
+    <article class="henti" data-kw="buahbatu" id="henti-buahbatu" style="--w:#224663;--g:#112A40">
+      <div class="henti-teks">
+        <h2>Buah Batu</h2>
+        <p>Datar, dekat tol, dan masih ada rumah di bawah dua miliar.</p>
+        <dl><div><dt>Ketinggian</dt><dd>680 mdpl</dd></div><div><dt>Dari kantor kami</dt><dd>7,3 km</dd></div></dl>
+        <a class="tombol" href="kawasan/buahbatu.html">Lihat 3 properti</a>
+      </div>
+      <figure class="henti-foto"><img src="foto/buahbatu-atap-k.webp" srcset="foto/buahbatu-atap-k.webp 820w, foto/buahbatu-atap.webp 1800w" sizes="(min-width:900px) 24vw, 40vw" width="1800" height="1350" alt="Atap genteng permukiman padat dilihat dari udara" loading="lazy" decoding="async"></figure>
+    </article>
+    <article class="henti" data-kw="dago" id="henti-dago" style="--w:#386588;--g:#1F435E">
+      <div class="henti-teks">
+        <h2>Dago</h2>
+        <p>Pohon besar, udara sejuk, kampus di ujung jalan.</p>
+        <dl><div><dt>Ketinggian</dt><dd>788 mdpl</dd></div><div><dt>Dari kantor kami</dt><dd>4,3 km</dd></div></dl>
+        <a class="tombol" href="kawasan/dago.html">Lihat 2 properti</a>
+      </div>
+      <figure class="henti-foto"><img src="foto/dago-udara-k.webp" srcset="foto/dago-udara-k.webp 820w, foto/dago-udara.webp 1800w" sizes="(min-width:900px) 24vw, 40vw" width="1800" height="1200" alt="Rumah besar di antara pepohonan dilihat dari udara" loading="lazy" decoding="async"></figure>
+    </article>
+    <article class="henti" data-kw="setiabudi" id="henti-setiabudi" style="--w:#487596;--g:#2A506C">
+      <div class="henti-teks">
+        <h2>Setiabudi</h2>
+        <p>Paling tinggi dari lima kawasan kami, dan paling dingin saat pagi.</p>
+        <dl><div><dt>Ketinggian</dt><dd>866 mdpl</dd></div><div><dt>Dari kantor kami</dt><dd>6,5 km</dd></div></dl>
+        <a class="tombol" href="kawasan/setiabudi.html">Lihat 3 properti</a>
+      </div>
+      <figure class="henti-foto"><img src="foto/setiabudi-isola-k.webp" srcset="foto/setiabudi-isola-k.webp 820w, foto/setiabudi-isola.webp 1800w" sizes="(min-width:900px) 24vw, 40vw" width="1800" height="1200" alt="Gedung Isola di kampus Universitas Pendidikan Indonesia" loading="lazy" decoding="async"></figure>
+    </article>
+    <article class="henti" data-kw="parahyangan" id="henti-parahyangan" style="--w:#1A3854;--g:#0C1E30">
+      <div class="henti-teks">
+        <h2>Kota Baru Parahyangan</h2>
+        <p>Kota mandiri di barat, dekat stasiun kereta cepat.</p>
+        <dl><div><dt>Ketinggian</dt><dd>661 mdpl</dd></div><div><dt>Dari kantor kami</dt><dd>20,9 km</dd></div></dl>
+        <a class="tombol" href="kawasan/parahyangan.html">Lihat 2 properti</a>
+      </div>
+      <figure class="henti-foto"><img src="foto/parahyangan-klaster-k.webp" srcset="foto/parahyangan-klaster-k.webp 820w, foto/parahyangan-klaster.webp 1800w" sizes="(min-width:900px) 24vw, 40vw" width="1800" height="1350" alt="Klaster rumah putih di tengah ruang hijau dilihat dari udara" loading="lazy" decoding="async"></figure>
+    </article>
+    <nav class="trayek" aria-label="Lompat ke kawasan">
+      <a href="#henti-braga" data-ke="braga" style="--w:#2B5575"><i></i><span>Braga</span></a><a href="#henti-buahbatu" data-ke="buahbatu" style="--w:#224663"><i></i><span>Buah Batu</span></a><a href="#henti-dago" data-ke="dago" style="--w:#386588"><i></i><span>Dago</span></a><a href="#henti-setiabudi" data-ke="setiabudi" style="--w:#487596"><i></i><span>Setiabudi</span></a><a href="#henti-parahyangan" data-ke="parahyangan" style="--w:#1A3854"><i></i><span>Parahyangan</span></a>
+      <a class="lewati" href="#terbaru">Lewati peta</a>
+    </nav>
+  </div>
+</section>
+
+<section class="blok" id="terbaru">
+  <div class="kepala-blok"><h2>Baru masuk bulan ini</h2><p>Geser di atas foto untuk berpindah ruang.</p></div>
+  <div class="kisi kisi-beranda">
+    <article class="kartu" data-id="sewa-apartemen-braga" style="--w:#2B5575">
+  <div class="geser" data-geser tabindex="-1"><figure><img src="foto/rs-106-1-k.webp" srcset="foto/rs-106-1-k.webp 820w, foto/rs-106-1.webp 1800w" sizes="(min-width:900px) 60vw, 92vw" width="1800" height="1116" alt="Ruang tamu, Apartemen sudut dengan pandangan kota" loading="lazy" decoding="async"><figcaption>Ruang tamu</figcaption></figure><figure><img src="foto/rs-106-2-k.webp" srcset="foto/rs-106-2-k.webp 820w, foto/rs-106-2.webp 1800w" sizes="(min-width:900px) 60vw, 92vw" width="1800" height="1202" alt="Balkon tertutup, Apartemen sudut dengan pandangan kota" loading="lazy" decoding="async"><figcaption>Balkon tertutup</figcaption></figure><figure><img src="foto/rs-106-3-k.webp" srcset="foto/rs-106-3-k.webp 820w, foto/rs-106-3.webp 1800w" sizes="(min-width:900px) 60vw, 92vw" width="1800" height="1200" alt="Kamar kedua, Apartemen sudut dengan pandangan kota" loading="lazy" decoding="async"><figcaption>Kamar kedua</figcaption></figure><figure><img src="foto/rs-106-4-k.webp" srcset="foto/rs-106-4-k.webp 820w, foto/rs-106-4.webp 1800w" sizes="(min-width:900px) 60vw, 92vw" width="1800" height="1200" alt="Ruang makan, Apartemen sudut dengan pandangan kota" loading="lazy" decoding="async"><figcaption>Ruang makan</figcaption></figure></div>
+  <button class="simpan" type="button" data-simpan="sewa-apartemen-braga" aria-pressed="false" aria-label="Simpan Apartemen sudut dengan pandangan kota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button>
+  <div class="kartu-isi">
+    <p class="kartu-harga">Rp72 juta<small> per tahun</small></p>
+    <h3><a href="properti/sewa-apartemen-braga.html">Apartemen sudut dengan pandangan kota</a></h3>
+    <p class="fakta">Bangunan 58 m², 2 kamar, SHMSRS</p>
+    <p class="kaw"><i></i>Braga<span>Disewakan, diperbarui 24 Desember</span></p>
+  </div>
+</article>
+    <article class="kartu" data-id="sewa-rumah-kaca-budiasih" style="--w:#487596">
+  <div class="geser" data-geser tabindex="-1"><figure><img src="foto/rs-105-1-k.webp" srcset="foto/rs-105-1-k.webp 820w, foto/rs-105-1.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1013" alt="Tampak depan, Rumah kaca di antara pohon, Budiasih" loading="lazy" decoding="async"><figcaption>Tampak depan</figcaption></figure><figure><img src="foto/rs-105-2-k.webp" srcset="foto/rs-105-2-k.webp 620w, foto/rs-105-2.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1625" alt="Ruang keluarga, Rumah kaca di antara pohon, Budiasih" loading="lazy" decoding="async"><figcaption>Ruang keluarga</figcaption></figure><figure><img src="foto/rs-105-3-k.webp" srcset="foto/rs-105-3-k.webp 620w, foto/rs-105-3.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1949" alt="Jendela taman, Rumah kaca di antara pohon, Budiasih" loading="lazy" decoding="async"><figcaption>Jendela taman</figcaption></figure><figure><img src="foto/rs-105-4-k.webp" srcset="foto/rs-105-4-k.webp 820w, foto/rs-105-4.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1201" alt="Kamar utama, Rumah kaca di antara pohon, Budiasih" loading="lazy" decoding="async"><figcaption>Kamar utama</figcaption></figure></div>
+  <button class="simpan" type="button" data-simpan="sewa-rumah-kaca-budiasih" aria-pressed="false" aria-label="Simpan Rumah kaca di antara pohon, Budiasih"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button>
+  <div class="kartu-isi">
+    <p class="kartu-harga">Rp165 juta<small> per tahun</small></p>
+    <h3><a href="properti/sewa-rumah-kaca-budiasih.html">Rumah kaca di antara pohon, Budiasih</a></h3>
+    <p class="fakta">Tanah 390 m², Bangunan 260 m², 3 kamar, SHM</p>
+    <p class="kaw"><i></i>Setiabudi<span>Disewakan, diperbarui 23 Desember</span></p>
+  </div>
+</article>
+    <article class="kartu" data-id="rumah-sudut-kolam-wangsapraja" style="--w:#1A3854">
+  <div class="geser" data-geser tabindex="-1"><figure><img src="foto/rs-111-1-k.webp" srcset="foto/rs-111-1-k.webp 820w, foto/rs-111-1.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1013" alt="Kolam dan halaman, Rumah sudut berkolam di Wangsapraja" loading="lazy" decoding="async"><figcaption>Kolam dan halaman</figcaption></figure><figure><img src="foto/rs-111-2-k.webp" srcset="foto/rs-111-2-k.webp 620w, foto/rs-111-2.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1625" alt="Ruang tamu, Rumah sudut berkolam di Wangsapraja" loading="lazy" decoding="async"><figcaption>Ruang tamu</figcaption></figure><figure><img src="foto/rs-111-3-k.webp" srcset="foto/rs-111-3-k.webp 820w, foto/rs-111-3.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1200" alt="Kamar utama, Rumah sudut berkolam di Wangsapraja" loading="lazy" decoding="async"><figcaption>Kamar utama</figcaption></figure><figure><img src="foto/rs-111-4-k.webp" srcset="foto/rs-111-4-k.webp 620w, foto/rs-111-4.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1625" alt="Kamar mandi, Rumah sudut berkolam di Wangsapraja" loading="lazy" decoding="async"><figcaption>Kamar mandi</figcaption></figure></div>
+  <button class="simpan" type="button" data-simpan="rumah-sudut-kolam-wangsapraja" aria-pressed="false" aria-label="Simpan Rumah sudut berkolam di Wangsapraja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button>
+  <div class="kartu-isi">
+    <p class="kartu-harga">Rp5,4 miliar</p>
+    <h3><a href="properti/rumah-sudut-kolam-wangsapraja.html">Rumah sudut berkolam di Wangsapraja</a></h3>
+    <p class="fakta">Tanah 450 m², Bangunan 310 m², 4 kamar, SHM</p>
+    <p class="kaw"><i></i>Parahyangan<span>Dijual, diperbarui 23 Desember</span></p>
+  </div>
+</article>
+    <article class="kartu" data-id="rumah-batu-tubagus-ismail" style="--w:#386588">
+  <div class="geser" data-geser tabindex="-1"><figure><img src="foto/rs-101-1-k.webp" srcset="foto/rs-101-1-k.webp 820w, foto/rs-101-1.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1200" alt="Tampak depan, Rumah batu di Tubagus Ismail" loading="lazy" decoding="async"><figcaption>Tampak depan</figcaption></figure><figure><img src="foto/rs-101-2-k.webp" srcset="foto/rs-101-2-k.webp 620w, foto/rs-101-2.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1625" alt="Ruang tamu, Rumah batu di Tubagus Ismail" loading="lazy" decoding="async"><figcaption>Ruang tamu</figcaption></figure><figure><img src="foto/rs-101-3-k.webp" srcset="foto/rs-101-3-k.webp 820w, foto/rs-101-3.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1200" alt="Ruang keluarga, Rumah batu di Tubagus Ismail" loading="lazy" decoding="async"><figcaption>Ruang keluarga</figcaption></figure><figure><img src="foto/rs-101-4-k.webp" srcset="foto/rs-101-4-k.webp 620w, foto/rs-101-4.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1625" alt="Selasar lantai dua, Rumah batu di Tubagus Ismail" loading="lazy" decoding="async"><figcaption>Selasar lantai dua</figcaption></figure><figure><img src="foto/rs-101-5-k.webp" srcset="foto/rs-101-5-k.webp 620w, foto/rs-101-5.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1625" alt="Kamar mandi tamu, Rumah batu di Tubagus Ismail" loading="lazy" decoding="async"><figcaption>Kamar mandi tamu</figcaption></figure></div>
+  <button class="simpan" type="button" data-simpan="rumah-batu-tubagus-ismail" aria-pressed="false" aria-label="Simpan Rumah batu di Tubagus Ismail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button>
+  <div class="kartu-isi">
+    <p class="kartu-harga">Rp6,9 miliar</p>
+    <h3><a href="properti/rumah-batu-tubagus-ismail.html">Rumah batu di Tubagus Ismail</a></h3>
+    <p class="fakta">Tanah 420 m², Bangunan 365 m², 4 kamar, SHM</p>
+    <p class="kaw"><i></i>Dago<span>Dijual, diperbarui 22 Desember</span></p>
+  </div>
+</article>
+    <article class="kartu" data-id="rumah-muka-lebar-batu-kencana" style="--w:#224663">
+  <div class="geser" data-geser tabindex="-1"><figure><img src="foto/rs-108-1-k.webp" srcset="foto/rs-108-1-k.webp 820w, foto/rs-108-1.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1200" alt="Tampak depan, Rumah muka lebar di Batu Kencana" loading="lazy" decoding="async"><figcaption>Tampak depan</figcaption></figure><figure><img src="foto/rs-108-2-k.webp" srcset="foto/rs-108-2-k.webp 820w, foto/rs-108-2.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1013" alt="Ruang keluarga, Rumah muka lebar di Batu Kencana" loading="lazy" decoding="async"><figcaption>Ruang keluarga</figcaption></figure><figure><img src="foto/rs-108-3-k.webp" srcset="foto/rs-108-3-k.webp 820w, foto/rs-108-3.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1201" alt="Dapur, Rumah muka lebar di Batu Kencana" loading="lazy" decoding="async"><figcaption>Dapur</figcaption></figure><figure><img src="foto/rs-108-4-k.webp" srcset="foto/rs-108-4-k.webp 820w, foto/rs-108-4.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1201" alt="Kamar utama, Rumah muka lebar di Batu Kencana" loading="lazy" decoding="async"><figcaption>Kamar utama</figcaption></figure></div>
+  <button class="simpan" type="button" data-simpan="rumah-muka-lebar-batu-kencana" aria-pressed="false" aria-label="Simpan Rumah muka lebar di Batu Kencana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button>
+  <div class="kartu-isi">
+    <p class="kartu-harga">Rp2,35 miliar</p>
+    <h3><a href="properti/rumah-muka-lebar-batu-kencana.html">Rumah muka lebar di Batu Kencana</a></h3>
+    <p class="fakta">Tanah 180 m², Bangunan 160 m², 3 kamar, SHM</p>
+    <p class="kaw"><i></i>Buah Batu<span>Dijual, diperbarui 21 Desember</span></p>
+  </div>
+</article>
+    <article class="kartu" data-id="rumah-kolam-geger-kalong" style="--w:#487596">
+  <div class="geser" data-geser tabindex="-1"><figure><img src="foto/rs-103-1-k.webp" srcset="foto/rs-103-1-k.webp 820w, foto/rs-103-1.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1013" alt="Kolam dan teras, Rumah taman dan kolam di Gegerkalong" loading="lazy" decoding="async"><figcaption>Kolam dan teras</figcaption></figure><figure><img src="foto/rs-103-2-k.webp" srcset="foto/rs-103-2-k.webp 820w, foto/rs-103-2.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1013" alt="Teras berkumpul, Rumah taman dan kolam di Gegerkalong" loading="lazy" decoding="async"><figcaption>Teras berkumpul</figcaption></figure><figure><img src="foto/rs-103-3-k.webp" srcset="foto/rs-103-3-k.webp 820w, foto/rs-103-3.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1800" alt="Kamar utama, Rumah taman dan kolam di Gegerkalong" loading="lazy" decoding="async"><figcaption>Kamar utama</figcaption></figure><figure><img src="foto/rs-103-4-k.webp" srcset="foto/rs-103-4-k.webp 820w, foto/rs-103-4.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1013" alt="Taman samping, Rumah taman dan kolam di Gegerkalong" loading="lazy" decoding="async"><figcaption>Taman samping</figcaption></figure><figure><img src="foto/rs-103-5-k.webp" srcset="foto/rs-103-5-k.webp 620w, foto/rs-103-5.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1950" alt="Kamar mandi utama, Rumah taman dan kolam di Gegerkalong" loading="lazy" decoding="async"><figcaption>Kamar mandi utama</figcaption></figure></div>
+  <button class="simpan" type="button" data-simpan="rumah-kolam-geger-kalong" aria-pressed="false" aria-label="Simpan Rumah taman dan kolam di Gegerkalong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button>
+  <div class="kartu-isi">
+    <p class="kartu-harga">Rp9,8 miliar</p>
+    <h3><a href="properti/rumah-kolam-geger-kalong.html">Rumah taman dan kolam di Gegerkalong</a></h3>
+    <p class="fakta">Tanah 760 m², Bangunan 520 m², 5 kamar, SHM</p>
+    <p class="kaw"><i></i>Setiabudi<span>Dijual, diperbarui 20 Desember</span></p>
+  </div>
+</article>
+    <article class="kartu" data-id="rumah-satu-lantai-parakan" style="--w:#224663">
+  <div class="geser" data-geser tabindex="-1"><figure><img src="foto/rs-109-1-k.webp" srcset="foto/rs-109-1-k.webp 620w, foto/rs-109-1.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1734" alt="Pintu masuk, Rumah satu lantai di Parakan" loading="lazy" decoding="async"><figcaption>Pintu masuk</figcaption></figure><figure><img src="foto/rs-109-2-k.webp" srcset="foto/rs-109-2-k.webp 620w, foto/rs-109-2.webp 1300w" sizes="(min-width:900px) 33vw, 92vw" width="1300" height="1625" alt="Ruang tamu, Rumah satu lantai di Parakan" loading="lazy" decoding="async"><figcaption>Ruang tamu</figcaption></figure><figure><img src="foto/rs-109-3-k.webp" srcset="foto/rs-109-3-k.webp 820w, foto/rs-109-3.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1199" alt="Dapur, Rumah satu lantai di Parakan" loading="lazy" decoding="async"><figcaption>Dapur</figcaption></figure><figure><img src="foto/rs-109-4-k.webp" srcset="foto/rs-109-4-k.webp 820w, foto/rs-109-4.webp 1800w" sizes="(min-width:900px) 33vw, 92vw" width="1800" height="1200" alt="Kamar kedua, Rumah satu lantai di Parakan" loading="lazy" decoding="async"><figcaption>Kamar kedua</figcaption></figure></div>
+  <button class="simpan" type="button" data-simpan="rumah-satu-lantai-parakan" aria-pressed="false" aria-label="Simpan Rumah satu lantai di Parakan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button>
+  <div class="kartu-isi">
+    <p class="kartu-harga">Rp1,65 miliar</p>
+    <h3><a href="properti/rumah-satu-lantai-parakan.html">Rumah satu lantai di Parakan</a></h3>
+    <p class="fakta">Tanah 135 m², Bangunan 95 m², 3 kamar, SHM</p>
+    <p class="kaw"><i></i>Buah Batu<span>Dijual, diperbarui 19 Desember</span></p>
+  </div>
+</article>
+    <a class="semua" href="properti.html"><img class="sketsa" src="foto/sketsa-rs-108.webp" width="1864" height="738" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>Semua 12 properti</span><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a>
+  </div>
+</section>
+
+<section class="blok tim" id="tim">
+  <div class="kepala-blok"><h2>Tiap kawasan dipegang orang yang hafal jalannya</h2><p>Makin tinggi kawasannya di atas permukaan laut, makin tinggi dan terang baloknya.</p></div>
+  <div class="balok">
+    <a href="agen/nadia.html" style="--w:#1A3854;--t:21">
+      <img src="foto/agen-nadia.webp" width="1817" height="2901" alt="Foto Nadia Kusuma" loading="lazy" decoding="async">
+      <span class="tiang"><b>Nadia Kusuma</b><span>Parahyangan</span><em>661 mdpl</em></span></a>
+    <a href="agen/hendra.html" style="--w:#224663;--t:40">
+      <img src="foto/agen-hendra.webp" width="2000" height="2590" alt="Foto Hendra Wijaya" loading="lazy" decoding="async">
+      <span class="tiang"><b>Hendra Wijaya</b><span>Buah Batu</span><em>680 mdpl</em></span></a>
+    <a href="agen/sarah.html" style="--w:#2B5575;--t:69">
+      <img src="foto/agen-sarah.webp" width="529" height="1169" alt="Foto Sarah Amalia" loading="lazy" decoding="async">
+      <span class="tiang"><b>Sarah Amalia</b><span>Braga</span><em>709 mdpl</em></span></a>
+    <a href="agen/ratna.html" style="--w:#386588;--t:148">
+      <img src="foto/agen-ratna.webp" width="1419" height="2573" alt="Foto Ratna Pradipta" loading="lazy" decoding="async">
+      <span class="tiang"><b>Ratna Pradipta</b><span>Dago</span><em>788 mdpl</em></span></a>
+    <a href="agen/bimo.html" style="--w:#487596;--t:226">
+      <img src="foto/agen-bimo.webp" width="1927" height="2058" alt="Foto Bimo Santika" loading="lazy" decoding="async">
+      <span class="tiang"><b>Bimo Santika</b><span>Setiabudi</span><em>866 mdpl</em></span></a>
+    <a href="agen/fajar.html" style="--w:#12263A;--t:69">
+      <img src="foto/agen-fajar.webp" width="1973" height="2474" alt="Foto Fajar Ramadhan" loading="lazy" decoding="async">
+      <span class="tiang"><b>Fajar Ramadhan</b><span>Sewa, semua kawasan</span><em>2 rumah disewakan</em></span></a>
+  </div>
+</section>
+
+<section class="blok uang" id="biaya">
+  <div class="kepala-blok"><h2>Harga rumah bukan angka terakhir</h2><p>Ikuti uangnya dari pembeli sampai penjual. Tiap jalur keluar adalah biaya yang perlu disiapkan.</p></div>
+  <div class="biaya" data-biaya data-harga="2350">
+  <div class="biaya-atur">
+    <label class="gelincir">Harga rumah <output data-o="harga"></output><input type="range" name="harga" min="500" max="10000" step="50" value="2350"></label>
+    <label class="gelincir">Komisi agen <output data-o="komisi"></output><input type="range" name="komisi" min="2" max="5" step="0.5" value="3"></label>
+    <label class="saklar"><input type="checkbox" name="pertama" checked><span>Ini properti pertama saya di Kota Bandung</span></label>
+  </div>
+  <div class="jalan-uang" data-jalan></div>
+  <p class="kecil">Perkiraan, bukan penetapan pajak. Nilai tanah diandaikan 60% dari harga. Komisi mengikuti perjanjian tertulis, di sini dianggap ditanggung penjual. Lebar jalur keluar diperbesar 4 kali supaya terlihat. Pastikan ke PPAT dan Bapenda. <a href="panduan/biaya-beli-rumah-seken.html">Dari mana angkanya</a></p>
+</div>
+</section>
+
+<section class="blok titip" id="titip">
+  <img src="foto/kunci-lebar-k.webp" srcset="foto/kunci-lebar-k.webp 820w, foto/kunci-lebar.webp 1800w" sizes="100vw" width="1800" height="1202" alt="Kunci rumah berpindah tangan" class="titip-foto" loading="lazy" decoding="async">
+  <div class="titip-isi"><h2>Punya rumah yang ingin dijual?</h2><p>Agen kawasan Anda datang, memotret, memeriksa berkas, lalu menyarankan harga. Anda membayar komisi hanya setelah transaksi selesai.</p><form class="form" data-wa="Halo Ruas, saya ingin menitipkan properti.">
+  <label>Kawasan atau alamat<input name="Lokasi" required autocomplete="street-address" placeholder="Misalnya Jalan Cisitu, Dago"></label>
+  <label>Jenis properti<select name="Jenis"><option>Rumah</option><option>Apartemen</option><option>Ruko atau rumah kantor</option><option>Tanah</option></select></label>
+  <fieldset><legend>Rencana</legend><div class="pilah"><label><input type="radio" name="Rencana" value="Jual" checked><span>Jual</span></label><label><input type="radio" name="Rencana" value="Sewakan"><span>Sewakan</span></label></div></fieldset>
+  <button class="tombol">Kirim lewat WhatsApp</button>
+  <p class="kecil">Situs tidak menyimpan isian ini. WhatsApp terbuka dengan pesan yang sudah terisi.</p>
+</form></div>
+</section>
+
+<section class="blok baca">
+  <div class="kepala-blok"><h2>Baca dulu sebelum menawar</h2></div>
+  <div class="baca-daftar"><a href="panduan/biaya-beli-rumah-seken.html"><img src="foto/kunci-k.webp" srcset="foto/kunci-k.webp 620w, foto/kunci.webp 1300w" sizes="(min-width:900px) 40vw, 92vw" width="1300" height="1947" alt="" loading="lazy" decoding="async"><h3>Berapa biaya di luar harga rumah seken?</h3><p>Pajak pembeli, pajak penjual, honor PPAT, dan balik nama, beserta siapa yang membayarnya.</p></a><a href="panduan/harga-rumah-bandung.html"><img src="foto/buahbatu-kota-k.webp" srcset="foto/buahbatu-kota-k.webp 620w, foto/buahbatu-kota.webp 1300w" sizes="(min-width:900px) 40vw, 92vw" width="1300" height="1950" alt="" loading="lazy" decoding="async"><h3>Harga rumah Bandung naik pelan, dan itu kabar baik</h3><p>Sebelas triwulan data Bank Indonesia, dan artinya saat Anda menawar.</p></a><a href="panduan/cek-sertifikat.html"><img src="foto/dago-udara-k.webp" srcset="foto/dago-udara-k.webp 820w, foto/dago-udara.webp 1800w" sizes="(min-width:900px) 40vw, 92vw" width="1800" height="1200" alt="" loading="lazy" decoding="async"><h3>Cek sertifikat sebelum membayar tanda jadi</h3><p>Urutan pemeriksaan dari ponsel sampai kantor pertanahan, dan batas masing-masing.</p></a></div>
+</section>
+</main>
+<footer class="kaki">
+  <div class="barisan" aria-hidden="true"><img class="sketsa" src="foto/sketsa-rs-108.webp" width="1864" height="738" alt="" aria-hidden="true" style="--t:0.64" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-104.webp" width="2000" height="1891" alt="" aria-hidden="true" style="--t:0.92" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-107.webp" width="1809" height="2609" alt="" aria-hidden="true" style="--t:1.28" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-101.webp" width="1775" height="821" alt="" aria-hidden="true" style="--t:0.72" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-102.webp" width="1774" height="2271" alt="" aria-hidden="true" style="--t:1.02" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-112.webp" width="1219" height="964" alt="" aria-hidden="true" style="--t:0.86" loading="lazy" decoding="async"><img class="sketsa" src="foto/sketsa-rs-105.webp" width="1079" height="889" alt="" aria-hidden="true" style="--t:0.9" loading="lazy" decoding="async"></div>
+  <div class="rambu-besar">
+    <p class="rambu-judul">Dari kantor kami di Braga</p>
+    <ul>
+      <li><a href="kawasan/braga.html" style="--w:#2B5575"><span class="ke" style="--d:180deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Braga</span><span class="km">di sini</span></a></li>
+      <li><a href="kawasan/buahbatu.html" style="--w:#224663"><span class="ke" style="--d:142deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Buah Batu</span><span class="km">7,3 km</span></a></li>
+      <li><a href="kawasan/dago.html" style="--w:#386588"><span class="ke" style="--d:7deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Dago</span><span class="km">4,3 km</span></a></li>
+      <li><a href="kawasan/setiabudi.html" style="--w:#487596"><span class="ke" style="--d:-18deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Setiabudi</span><span class="km">6,5 km</span></a></li>
+      <li><a href="kawasan/parahyangan.html" style="--w:#1A3854"><span class="ke" style="--d:-67deg"><svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></span><span>Kota Baru Parahyangan</span><span class="km">20,9 km</span></a></li>
+    </ul>
+  </div>
+  <div class="kaki-isi">
+    <div><p class="logo">Ruas</p><p>PT Ruas Properti Nusantara (contoh)<br>Jalan Braga (alamat contoh), Bandung<br>Buka setiap hari, 9.00 sampai 18.00</p></div>
+    <nav aria-label="Halaman lain"><a href="jual.html">Titip jual atau sewa</a><a href="tentang.html">Tentang kantor</a><a href="kontak.html">Kontak</a><a href="privasi.html">Privasi</a></nav>
+    <div><p><a href="https://wa.me/6280000000000?text=Halo%20Ruas%2C%20saya%20ingin%20bertanya%20tentang%20properti.">WhatsApp 0800 0000 0000</a><br><a href="mailto:halo@contoh.id">halo@contoh.id</a></p><p class="izin">NIB 0000000000000 (contoh)<br>Sertifikat Standar P4 00000000 (contoh)</p></div>
+  </div>
+  <p class="kredit">Contoh template. Listing, agen, harga, dan nomor izin tidak nyata. Peta © kontributor <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, ketinggian dari Terrain Tiles. Foto dari <a href="https://www.pexels.com/license/">Pexels</a>.</p>
+</footer>
+<script type="module" src="js/umum.js"></script>
+<script type="module" src="js/cerita.js"></script>
+<script type="module" src="js/biaya.js"></script>
+</body>
+</html>
