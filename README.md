@@ -4,6 +4,28 @@ Contoh tayang: https://indras87.github.io/template-agen-properti/
 
 Template website kantor agen properti. HTML, CSS, dan JavaScript biasa, tanpa proses build di server. 39 halaman.
 
+[![Beranda Ruas: peta 3D Bandung dengan rumah berdiri di lokasinya](tangkapan/beranda.webp)](https://indras87.github.io/template-agen-properti/)
+
+## Tampilan
+
+Rumah di peta muncul sebagai sketsa arsitektur, lalu terisi menjadi foto saat halaman digulir.
+
+| Sketsa | Foto |
+|---|---|
+| ![Dago, rumah masih berupa sketsa](tangkapan/sketsa.webp) | ![Dago, rumah sudah berupa foto](tangkapan/cerita.webp) |
+
+| | |
+|---|---|
+| ![Daftar properti dengan saringan dan peta](tangkapan/properti.webp) | ![Halaman detail properti](tangkapan/detail.webp) |
+| ![Penampang ketinggian lima kawasan](tangkapan/kawasan.webp) | ![Simulasi biaya berbentuk jalan](tangkapan/biaya.webp) |
+| ![Agen berdiri di balok setinggi kawasannya](tangkapan/agen.webp) | |
+
+### Ponsel
+
+| Beranda | Cerita kota | Kawasan | Properti |
+|---|---|---|---|
+| ![Beranda di ponsel](tangkapan/ponsel-beranda.webp) | ![Cerita kota di ponsel](tangkapan/ponsel-cerita.webp) | ![Halaman kawasan di ponsel](tangkapan/ponsel-kawasan.webp) | ![Daftar properti di ponsel](tangkapan/ponsel-properti.webp) |
+
 ## Menjalankan
 
 Butuh server lokal karena peta memuat data lewat `fetch`:
